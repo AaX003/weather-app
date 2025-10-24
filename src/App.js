@@ -54,22 +54,18 @@ function App() {
 
       </section>
      
-      <div className="weather-display-container" 
-      style={{ 
-        background: !weather ? "transparent" : "#d6d6d62b",
-        boxShadow: !weather ? "none" : "0px 2px 10px #0000002a",
-        border: !weather ? "none" : "#cecece9d"}}>
+      <div className="weather-display-container">
         {isLoading && !weather && (<small className="loading-msg">Loading weather data...</small>)}
           { !err && weather && <h3 className="name">{weather.n}</h3> }
           { !err && weather && <h3 className="temp">{weather.temp}°C</h3> }
           { !err && weather && <h3 className="condition">{weather.condition}</h3> }
-      </div>
 
-      {err && (
-        <section className="err-display-container">
-          <small className="err-msg">{err}</small>
-        </section>
-      )}
+        {err && (
+          <section className="err-display-container">
+            <small className="err-msg">{err}</small>
+          </section>
+        )}
+      </div>
     </div>
   );
 }
