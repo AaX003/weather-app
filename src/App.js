@@ -49,7 +49,7 @@ function App() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           onKeyDown={HandleSearch}
-          placeholder="Enter Location"
+          placeholder="Enter Location and Press Enter"
           />
 
       </section>
